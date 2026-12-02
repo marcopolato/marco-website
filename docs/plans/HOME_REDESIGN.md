@@ -71,14 +71,14 @@ experience through purposeful and accessible motion.
 - [x] Expand the personal interests section.
 - [x] Implement accessible expandable interest rows.
 - [x] Add the TrackDex project connection.
-- [ ] Preserve quick contact links.
-- [ ] Verify responsive layouts.
+- [x] Preserve quick contact links.
+- [x] Verify responsive layouts.
 
 ### Phase 3 — Motion and interactions
 
-- [ ] Evaluate one-time typing animation in the hero.
-- [ ] Add subtle scroll reveal animations.
-- [ ] Refine expandable content transitions.
+- [x] Evaluate one-time typing animation in the hero.
+- [x] Evaluate scroll reveal animations and remove them after testing.
+- [x] Refine expandable content transitions.
 - [ ] Evaluate improvements to menu interactions.
 - [ ] Respect reduced-motion preferences.
 - [ ] Verify accessibility and performance.
@@ -117,7 +117,7 @@ experience through purposeful and accessible motion.
 
 ## Progress
 
-Status: In Progress - Phase 2.
+Status: In Progress - Phase 3.
 
 Verification results: None.
 
