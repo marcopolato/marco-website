@@ -11,8 +11,8 @@ experience through purposeful and accessible motion.
 - The homepage contains a hero, featured project,
   personal interests, and contact links.
 - Personal interests are presented as a simple list.
-- No dedicated About Me page exists.
-- Contact actions lead to the homepage contact section.
+- Dedicated About Me page with contacts.
+- Contact actions lead to the About me page contacts section.
 - Projects and experience already have dedicated pages.
 - Basic control transitions are implemented.
 
@@ -55,13 +55,13 @@ experience through purposeful and accessible motion.
 
 ### Phase 1 — About Me page
 
-- [ ] Inspect existing routes and navigation.
-- [ ] Extend localized routing and messages.
-- [ ] Create the shared About Me page component.
-- [ ] Create Italian and English routes.
-- [ ] Reuse existing contact links.
-- [ ] Update navigation and contact destinations.
-- [ ] Verify the new page in both languages and themes.
+- [x] Inspect existing routes and navigation.
+- [x] Extend localized routing and messages.
+- [x] Create the shared About Me page component.
+- [x] Create Italian and English routes.
+- [x] Reuse existing contact links.
+- [x] Update navigation and contact destinations.
+- [x] Verify the new page in both languages and themes.
 
 ### Phase 2 — Homepage redesign
 
@@ -111,14 +111,14 @@ experience through purposeful and accessible motion.
 
 ## Open questions
 
-- Final About Me page content and visual composition.
+- Finalize the bilingual About Me copy within the approved layout.
 - Exact animation timing and easing.
 - Whether page transitions provide sufficient value.
 - Whether new reusable components are necessary.
 
 ## Progress
 
-Status: Not started.
+Status: In Progress - Phase 1.
 
 Verification results: None.
 
