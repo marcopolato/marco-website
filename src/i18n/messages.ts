@@ -20,11 +20,9 @@ interface Messages {
   experienceTitle: string;
   experiencePageDescription: string;
   exploreProjectsAction: string;
-  featuredProjectTitle: string;
   heroTitle: string;
   heroTitleAccent: string;
   homeNavLabel: string;
-  interests: string[];
   interestsTitle: string;
   introduction: string;
   languageLabel: string;
@@ -76,14 +74,12 @@ export const messages = {
     experienceNavLabel: 'Esperienza',
     experienceTitle: 'Esperienza e percorso',
     exploreProjectsAction: 'Esplora i progetti',
-    featuredProjectTitle: 'Progetto in evidenza',
     heroTitle: 'Sviluppo applicazioni',
     heroTitleAccent: 'web e mobile.',
     homeNavLabel: 'Home',
-    interests: ['Carte Pokémon', 'LEGO', 'Viaggi', 'Sport'],
     interestsTitle: 'Fuori dal lavoro',
     introduction:
-      'Lavoro con il cliente per chiarire requisiti e priorità e organizzo le attività del team.',
+      'Sono Marco, sviluppatore software a Padova. Lavoro con i clienti per chiarire i requisiti e organizzo le attività del team.',
     languageLabel: 'Seleziona la lingua',
     learningsTitle: 'Cosa ho imparato',
     navigationLabel: 'Navigazione principale',
@@ -134,14 +130,12 @@ export const messages = {
     experiencePresent: 'present',
     experienceTitle: 'Experience & background',
     exploreProjectsAction: 'Explore projects',
-    featuredProjectTitle: 'Featured project',
     heroTitle: 'I build',
     heroTitleAccent: 'web and mobile apps.',
     homeNavLabel: 'Home',
-    interests: ['Pokémon cards', 'LEGO', 'Travel', 'Sports'],
     interestsTitle: 'Outside of work',
     introduction:
-      'I work with clients to clarify requirements and priorities and organize the team’s work.',
+      'I’m Marco, a software developer in Padua. I work with clients to clarify requirements and help organize the team’s work.',
     languageLabel: 'Select language',
     learningsTitle: 'What I learned',
     navigationLabel: 'Main navigation',

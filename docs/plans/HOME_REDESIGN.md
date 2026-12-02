@@ -8,9 +8,8 @@ experience through purposeful and accessible motion.
 
 ## Current implementation
 
-- The homepage contains a hero, featured project,
-  personal interests, and contact links.
-- Personal interests are presented as a simple list.
+- The homepage contains a hero, personal interests, and contact links.
+- Personal interests are presented as expandable rows, with a link to TrackDex.
 - Dedicated About Me page with contacts.
 - Contact actions lead to the About me page contacts section.
 - Projects and experience already have dedicated pages.
@@ -65,13 +64,13 @@ experience through purposeful and accessible motion.
 
 ### Phase 2 — Homepage redesign
 
-- [ ] Review the existing homepage structure.
-- [ ] Validate the approved visual direction.
-- [ ] Refine the introduction and calls to action.
-- [ ] Remove the featured project section.
-- [ ] Expand the personal interests section.
-- [ ] Implement accessible expandable interest rows.
-- [ ] Add the TrackDex project connection.
+- [x] Review the existing homepage structure.
+- [x] Validate the approved visual direction.
+- [x] Refine the introduction and calls to action.
+- [x] Remove the featured project section.
+- [x] Expand the personal interests section.
+- [x] Implement accessible expandable interest rows.
+- [x] Add the TrackDex project connection.
 - [ ] Preserve quick contact links.
 - [ ] Verify responsive layouts.
 
@@ -118,7 +117,7 @@ experience through purposeful and accessible motion.
 
 ## Progress
 
-Status: In Progress - Phase 1.
+Status: In Progress - Phase 2.
 
 Verification results: None.
 
