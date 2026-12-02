@@ -1,8 +1,12 @@
 export type Locale = 'it' | 'en';
 
 interface Messages {
+  aboutNavLabel: string;
+  aboutPageTitle: string;
+  aboutPageDescription: string;
   activitiesTitle: string;
   backgroundAction: string;
+  backToHome: string;
   backToProjects: string;
   contactAction: string;
   contactsTitle: string;
@@ -51,8 +55,13 @@ interface Messages {
 
 export const messages = {
   it: {
+    aboutNavLabel: 'Su di me',
+    aboutPageTitle: 'Su di me | Marco Polato',
+    aboutPageDescription:
+      'Il mio percorso nello sviluppo web e mobile, come lavoro e come contattarmi.',
     activitiesTitle: 'Attività svolte e scelte tecniche',
     backgroundAction: 'Il mio percorso',
+    backToHome: 'Torna alla home',
     backToProjects: 'Torna ai progetti',
     contactAction: 'Contattami',
     contactsTitle: 'Contatti',
@@ -104,8 +113,13 @@ export const messages = {
     viewProjectDetails: 'Scopri il progetto',
   },
   en: {
+    aboutNavLabel: 'About',
+    aboutPageTitle: 'About | Marco Polato',
+    aboutPageDescription:
+      'My background in web and mobile development, how I work, and how to get in touch.',
     activitiesTitle: 'Work done and technical decisions',
     backgroundAction: 'My background',
+    backToHome: 'Back to home',
     backToProjects: 'Back to projects',
     contactAction: 'Contact me',
     contactsTitle: 'Contacts',

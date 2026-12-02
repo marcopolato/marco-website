@@ -1,0 +1,191 @@
+---
+import { Image } from 'astro:assets';
+import portrait from '../../assets/profile/marco.webp';
+import { aboutContent } from '../../data/about';
+import { messages, type Locale } from '../../i18n/messages';
+import { getContactSectionId, getPageUrl } from '../../i18n/paths';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactLinks from '../ContactLinks.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = messages[locale];
+const content = aboutContent[locale];
+const contactId = getContactSectionId(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  title={t.aboutPageTitle}
+  description={t.aboutPageDescription}
+>
+  <div class="about-page">
+    <header class="about-page__hero">
+      <div class="about-page__intro">
+        <h1>
+          {content.greeting} <em>Marco.</em>
+        </h1>
+        <p>{content.introduction}</p>
+        <a href={`#${contactId}`}>{t.contactAction}</a>
+      </div>
+      <Image
+        src={portrait}
+        alt={t.portraitAlt}
+        width={672}
+        layout="constrained"
+        sizes="(min-width: 52rem) 272px, (min-width: 24rem) 336px, calc(100vw - 2rem)"
+        priority
+        class="about-page__portrait"
+      />
+    </header>
+
+    <section
+      class="about-page__section about-page__split"
+      aria-labelledby="about-journey"
+    >
+      <h2 id="about-journey">{content.journeyTitle}</h2>
+      <div class="about-page__copy">
+        {content.journey.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+        <a href={getPageUrl(locale, 'experience')}>{t.backgroundAction}</a>
+      </div>
+    </section>
+
+    <section
+      class="about-page__section about-page__split"
+      aria-labelledby="about-work"
+    >
+      <h2 id="about-work">{content.workTitle}</h2>
+      <dl class="about-page__work">
+        {content.work.map(({ title, description }) => (
+          <div>
+            <dt>{title}</dt>
+            <dd>{description}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section
+      class="about-page__section"
+      id={contactId}
+      aria-labelledby="about-contact"
+    >
+      <div class="about-page__contact">
+        <h2 id="about-contact">{content.contactTitle}</h2>
+        <ContactLinks locale={locale} />
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .about-page__hero,
+  .about-page__split {
+    display: grid;
+    gap: clamp(1.5rem, 5vw, 4rem);
+  }
+
+  .about-page__hero {
+    align-items: center;
+    padding-block: clamp(2.5rem, 6vw, 4.25rem);
+  }
+
+  h1,
+  h2 {
+    letter-spacing: -0.04em;
+  }
+
+  h1 {
+    font-size: clamp(2.35rem, 6vw, 4.5rem);
+  }
+
+  h1 em {
+    color: var(--accent-text);
+    font-family: var(--font-source-serif, Georgia, serif);
+    font-weight: 500;
+  }
+
+  h2 {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .about-page__intro p,
+  .about-page__copy,
+  dd {
+    max-width: 60ch;
+    color: var(--text-muted);
+  }
+
+  .about-page__intro p,
+  .about-page__copy p + p {
+    margin-block-start: 0.75rem;
+  }
+
+  .about-page__intro a,
+  .about-page__copy a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    margin-block-start: 0.5rem;
+  }
+
+  .about-page__portrait {
+    display: block;
+    width: min(100%, 21rem);
+    height: auto;
+    border-radius: 0.375rem;
+  }
+
+  .about-page__section {
+    padding-block: clamp(2rem, 5vw, 3rem);
+    border-top: 1px solid var(--rule);
+    scroll-margin-top: 1.5rem;
+  }
+
+  .about-page__work {
+    margin: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .about-page__work > div {
+    padding-block: 0.75rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  .about-page__contact {
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-inline-start: 1px solid var(--accent-text);
+    background: var(--surface-muted);
+  }
+
+  @media (min-width: 52rem) {
+    .about-page__hero {
+      grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr);
+    }
+
+    .about-page__portrait {
+      grid-area: 1 / 1;
+    }
+
+    .about-page__intro {
+      grid-area: 1 / 2;
+    }
+
+    .about-page__split {
+      grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    }
+  }
+</style>

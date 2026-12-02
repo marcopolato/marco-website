@@ -25,14 +25,14 @@
 - [x] Design system.
 - [x] Planning instructions.
 - [x] Project roadmap.
-- [ ] Review available skills and tools.
-- [ ] Update README documentation references.
-- [ ] Validate documentation consistency.
+- [x] Review available skills and tools.
+- [x] Update README documentation references.
+- [x] Validate documentation consistency.
 
 ## Milestone 3 — Content and pages
 
 - [ ] Redesign the homepage.
-- [ ] Rework the featured project section.
+- [ ] Remove the featured project section from the homepage.
 - [ ] Improve the professional presentation.
 - [ ] Expand personal interests.
 - [ ] Create a dedicated About Me page.
