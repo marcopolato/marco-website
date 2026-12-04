@@ -40,6 +40,7 @@ The project is also a practical learning environment for:
 - Support Italian and English with equivalent content.
 - Provide light and dark themes.
 - Preserve the selected theme across navigation.
+- Give the biography and primary contact section a dedicated About page. Keep quick contact links on the homepage.
 
 ## Architecture decisions
 

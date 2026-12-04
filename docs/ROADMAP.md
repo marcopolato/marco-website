@@ -31,21 +31,21 @@
 
 ## Milestone 3 — Content and pages
 
-- [ ] Redesign the homepage.
-- [ ] Remove the featured project section from the homepage.
-- [ ] Improve the professional presentation.
-- [ ] Expand personal interests.
-- [ ] Create a dedicated About Me page.
-- [ ] Add contact information to the About Me page.
-- [ ] Update navigation and contact destinations.
-- [ ] Review Italian and English content.
+- [x] Redesign the homepage.
+- [x] Remove the featured project section from the homepage.
+- [x] Improve the professional presentation.
+- [x] Expand personal interests.
+- [x] Create a dedicated About Me page.
+- [x] Add contact information to the About Me page.
+- [x] Update navigation and contact destinations.
+- [x] Review Italian and English content.
 
 ## Milestone 4 — Interaction and visual refinement
 
 - [ ] Introduce accessible scroll animations.
 - [ ] Evaluate page transition patterns.
-- [ ] Improve menu and navigation interactions.
-- [ ] Evaluate animated typography and typing effects.
+- [x] Improve menu and navigation interactions.
+- [x] Evaluate animated typography and typing effects.
 - [ ] Refine hover and focus states.
 - [ ] Consolidate reusable UI patterns.
 - [ ] Review visual consistency across pages and themes.
