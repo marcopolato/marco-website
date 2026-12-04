@@ -79,21 +79,21 @@ experience through purposeful and accessible motion.
 - [x] Evaluate one-time typing animation in the hero.
 - [x] Evaluate scroll reveal animations and remove them after testing.
 - [x] Refine expandable content transitions.
-- [ ] Evaluate improvements to menu interactions.
-- [ ] Respect reduced-motion preferences.
-- [ ] Verify accessibility and performance.
+- [x] Evaluate improvements to menu interactions.
+- [x] Respect reduced-motion preferences.
+- [x] Verify accessibility and performance.
 
 ### Phase 4 — Final review
 
-- [ ] Review visual consistency.
-- [ ] Review both supported languages.
-- [ ] Review both supported themes.
-- [ ] Perform guided code review.
-- [ ] Verify keyboard navigation and focus.
-- [ ] Verify relevant responsive breakpoints.
-- [ ] Run formatting and type checks.
-- [ ] Verify production build.
-- [ ] Update project documentation and roadmap.
+- [x] Review visual consistency.
+- [x] Review both supported languages.
+- [x] Review both supported themes.
+- [x] Perform guided code review.
+- [x] Verify keyboard navigation and focus.
+- [x] Verify relevant responsive breakpoints.
+- [x] Run formatting and type checks.
+- [x] Verify production build.
+- [x] Update project documentation and roadmap.
 
 ## Acceptance criteria
 
@@ -117,9 +117,9 @@ experience through purposeful and accessible motion.
 
 ## Progress
 
-Status: In Progress - Phase 3.
+Status: Complete.
 
-Verification results: None.
+Final review: Verified Home and About in both languages and themes. Formatting, Astro diagnostics, and the static build passed. All local links and assets resolved.
 
 ## Maintenance
 
